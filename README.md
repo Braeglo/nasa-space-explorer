@@ -1,0 +1,2 @@
+# NASA Space Explorer
+Open index.html in a browser with internet access. The default range is April 12–20, 2025 (nine days). The NASA public DEMO_KEY is rate limited; replace it with your own NASA API key if necessary. Do not publish a private key; use a server-side proxy for production. To publish, upload index.html to a GitHub repository, then enable Settings > Pages > Deploy from a branch > main / root. Test nine cards, a modal, another date range, and video links before submitting. This project is educational and not affiliated with NASA.
